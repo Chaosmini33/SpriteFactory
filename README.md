@@ -40,18 +40,3 @@ python main.py build examples/01_hover_drone.spx -o output/drone_bundle.zip --fo
 # Individual frames
 python main.py build examples/03_seamless_endland.spx -o output/spore_frames --format frames
 ```
-
-## Examples Included
-
-- `examples/01_hover_drone.spx` — 64×64 multi-direction drone (`east/west/south/north`), `idle/drive/load/unload`, `variant "plasma"`.
-- `examples/02_plasma_generator.spx` — 96×64 building using `static` + `state "working"` delta animation and 3 climate variants.
-- `examples/03_seamless_endland.spx` — 64×64 `seamless true` animated Endland spore tile.
-- `examples/04_hd_crystal_orb.spx` — 64×64 `supersample 2` glowing animated crystal orb.
-
-See [docs/SPRITESCRIPT_SPEC.md](docs/SPRITESCRIPT_SPEC.md) for the complete language reference and AI prompt template.
-
-## Running Tests
-
-```bash
-python -m unittest discover -s tests -v
-```
